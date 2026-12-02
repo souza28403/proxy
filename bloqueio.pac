@@ -1,6 +1,7 @@
 function FindProxyForURL(url, host) {
     var sitesBloqueados = [
         "facebook.com",
+        "youtube.com",
         "web.whatsapp.com"
     ];
 
